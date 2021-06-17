@@ -1,6 +1,7 @@
 # Dependencies
 * zsh
 * git
+* neovim
 * [alacritty](https://github.com/alacritty/alacritty)
 * [sway](https://github.com/swaywm/sway)
 * [waybar](https://github.com/Alexays/Waybar)
@@ -9,8 +10,11 @@
 * [mako](https://github.com/emersion/mako)
 * [grim](https://github.com/emersion/grim)
 * [slurp](https://github.com/emersion/slurp)
+* [wl-clipboard](https://github.com/bugaevc/wl-clipboard)
 * [gammastep](https://gitlab.com/chinstrap/gammastep)
 * [scream](https://github.com/duncanthrax/scream)
+* [rbw](https://git.tozt.net/rbw)
+* [rofi-rbw](https://github.com/fdw/rofi-rbw)
 
 # Installing
 ```
