@@ -16,6 +16,7 @@
 * [rbw](https://git.tozt.net/rbw)
 * [rofi-rbw](https://github.com/fdw/rofi-rbw)
 * [sway-launcher-desktop](https://github.com/Biont/sway-launcher-desktop)
+* [realmenu](https://git.glargh.fr/nabos/realmenu) (not available at the moment, sorry)
 
 # Installing
 ```
