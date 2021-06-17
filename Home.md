@@ -1,3 +1,18 @@
+# Dependencies
+* zsh
+* git
+* [alacritty](https://github.com/alacritty/alacritty)
+* [sway](https://github.com/swaywm/sway)
+* [waybar](https://github.com/Alexays/Waybar)
+* [swayidle](https://github.com/swaywm/swayidle)
+* [swaylock-effects](https://github.com/mortie/swaylock-effects)
+* [mako](https://github.com/emersion/mako)
+* [grim](https://github.com/emersion/grim)
+* [slurp](https://github.com/emersion/slurp)
+* [gammastep](https://gitlab.com/chinstrap/gammastep)
+* [scream](https://github.com/duncanthrax/scream)
+
+# Installing
 ```
 git clone --bare https://github.com/nab-os/.dotfiles $HOME/.dotfiles
 alias dotfiles="git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME"
@@ -5,8 +20,6 @@ dotfiles checkout
 git clone https://github.com/zsh-users/zsh-autosuggestions ~/.config/zsh/zsh-autosuggestions
 git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.config/zsh/zsh-syntax-highlighting
 
-
 #Be carefull when directly executing a script after downloading it !!! Especially since Starship need sudo rights to install
 sh -c "$(curl -fsSL https://starship.rs/install.sh)"
-
 ```
