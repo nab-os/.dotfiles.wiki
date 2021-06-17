@@ -15,6 +15,7 @@
 * [scream](https://github.com/duncanthrax/scream)
 * [rbw](https://git.tozt.net/rbw)
 * [rofi-rbw](https://github.com/fdw/rofi-rbw)
+* [sway-launcher-desktop](https://github.com/Biont/sway-launcher-desktop)
 
 # Installing
 ```
