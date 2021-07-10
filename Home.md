@@ -1,7 +1,10 @@
 # Dependencies
 * zsh
 * git
-* neovim
+* neovim (and it's config dependencies):
+  * [black](https://github.com/psf/black)
+  * [fzf](https://github.com/junegunn/fzf)
+  * [ag](https://github.com/ggreer/the_silver_searcher) 
 * [alacritty](https://github.com/alacritty/alacritty)
 * [sway](https://github.com/swaywm/sway)
 * [waybar](https://github.com/Alexays/Waybar)
