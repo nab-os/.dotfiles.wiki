@@ -32,6 +32,7 @@ dotfiles config status.showUntrackedFiles no
 git clone https://github.com/zsh-users/zsh-autosuggestions ~/.config/zsh/zsh-autosuggestions
 git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.config/zsh/zsh-syntax-highlighting
 
-sudo apt install cargo
+#Be carefull when directly executing a script after downloading it !!!
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 cargo install starship
 ```
