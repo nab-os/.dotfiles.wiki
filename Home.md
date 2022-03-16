@@ -20,6 +20,7 @@
 * [rofi-rbw](https://github.com/fdw/rofi-rbw)
 * [sway-launcher-desktop](https://github.com/Biont/sway-launcher-desktop)
 * [realmenu](https://git.glargh.fr/nabos/realmenu) (not available at the moment, sorry)
+* [starship](https://github.com/starship/starship)
 
 # Installing
 ```
@@ -30,6 +31,6 @@ dotfiles config status.showUntrackedFiles no
 git clone https://github.com/zsh-users/zsh-autosuggestions ~/.config/zsh/zsh-autosuggestions
 git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.config/zsh/zsh-syntax-highlighting
 
-#Be carefull when directly executing a script after downloading it !!! Especially since Starship need sudo rights to install
-sh -c "$(curl -fsSL https://starship.rs/install.sh)"
+sudo apt install cargo
+cargo install starship
 ```
