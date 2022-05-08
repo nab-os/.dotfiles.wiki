@@ -34,6 +34,11 @@ dotfiles config status.showUntrackedFiles no
 git clone https://github.com/zsh-users/zsh-autosuggestions ~/.config/zsh/zsh-autosuggestions
 git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.config/zsh/zsh-syntax-highlighting
 
+git clone https://github.com/nab-os/realmenu ~/.config/realmenu
+git clone https://github.com/zsh-users/zsh-autosuggestions ~/.config/realmenu/zsh-autosuggestions
+git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.config/realmenu/zsh-syntax-highlighting
+ln -s ~/.config/realmenu/swayconfig ~/.config/sway/configs-enabled/53-realmenu.conf
+
 #Be carefull when directly executing a script after downloading it !!!
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 source $HOME/.cargo/env
