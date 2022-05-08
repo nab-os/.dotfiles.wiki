@@ -35,8 +35,8 @@ git clone https://github.com/zsh-users/zsh-autosuggestions ~/.config/zsh/zsh-aut
 git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.config/zsh/zsh-syntax-highlighting
 
 git clone https://github.com/nab-os/realmenu ~/.config/realmenu
-git clone https://github.com/zsh-users/zsh-autosuggestions ~/.config/realmenu/zsh-autosuggestions
-git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.config/realmenu/zsh-syntax-highlighting
+ln -s ~/config/zsh/zsh-autosuggestions ~/.config/realmenu/
+ln -s ~/config/zsh/zsh-syntax-highlighting ~/.config/realmenu/
 ln -s ~/.config/realmenu/swayconfig ~/.config/sway/configs-enabled/53-realmenu.conf
 
 #Be carefull when directly executing a script after downloading it !!!
