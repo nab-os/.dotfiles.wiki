@@ -43,5 +43,4 @@ ln -s ~/.config/realmenu/swayconfig ~/.config/sway/configs-enabled/53-realmenu.c
 #Be carefull when directly executing a script after downloading it !!!
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 source $HOME/.cargo/env
-cargo install starship
 ```
