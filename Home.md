@@ -6,6 +6,7 @@
   * [fzf](https://github.com/junegunn/fzf)
   * [ag](https://github.com/ggreer/the_silver_searcher) 
   * [ripgrep](https://github.com/BurntSushi/ripgrep)
+* [helix](https://github.com/helix-editor/helix) currently testing
 * [alacritty](https://github.com/alacritty/alacritty)
 * [sway](https://github.com/swaywm/sway)
 * [waybar](https://github.com/Alexays/Waybar)
