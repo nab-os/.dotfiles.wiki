@@ -1,11 +1,6 @@
 # Dependencies
 * zsh
 * git
-* neovim (and it's config dependencies):
-  * [black](https://github.com/psf/black)
-  * [fzf](https://github.com/junegunn/fzf)
-  * [ag](https://github.com/ggreer/the_silver_searcher) 
-  * [ripgrep](https://github.com/BurntSushi/ripgrep)
 * [helix](https://github.com/helix-editor/helix) currently testing
 * [alacritty](https://github.com/alacritty/alacritty)
 * [sway](https://github.com/swaywm/sway)
@@ -22,7 +17,8 @@
 * [rofi-rbw](https://github.com/fdw/rofi-rbw)
 * [sway-launcher-desktop](https://github.com/Biont/sway-launcher-desktop)
 * [realmenu](https://github.com/nab-os/realmenu)
-* [starship](https://github.com/starship/starship)
+* [zellij](https://github.com/zellij-org/zellij)
+* [ripgrep](https://github.com/BurntSushi/ripgrep)
 
 # Installing
 ```
