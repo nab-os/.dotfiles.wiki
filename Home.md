@@ -1,7 +1,7 @@
 # Dependencies
 * zsh
 * git
-* [helix](https://github.com/helix-editor/helix) currently testing
+* [helix](https://github.com/helix-editor/helix)
 * [alacritty](https://github.com/alacritty/alacritty)
 * [sway](https://github.com/swaywm/sway)
 * [waybar](https://github.com/Alexays/Waybar)
