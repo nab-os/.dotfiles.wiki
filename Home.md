@@ -17,7 +17,7 @@
 * [rofi-rbw](https://github.com/fdw/rofi-rbw)
 * [sway-launcher-desktop](https://github.com/Biont/sway-launcher-desktop)
 * [realmenu](https://github.com/nab-os/realmenu)
-* [zellij](https://github.com/zellij-org/zellij)
+* [wezterm](https://github.com/wez/wezterm)
 * [ripgrep](https://github.com/BurntSushi/ripgrep)
 
 # Installing
