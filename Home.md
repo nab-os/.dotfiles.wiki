@@ -3,6 +3,7 @@
 * git
 * [helix](https://github.com/helix-editor/helix)
 * [alacritty](https://github.com/alacritty/alacritty)
+* [wezterm](https://github.com/wez/wezterm)
 * [sway](https://github.com/swaywm/sway)
 * [waybar](https://github.com/Alexays/Waybar)
 * [swayidle](https://github.com/swaywm/swayidle)
@@ -17,7 +18,6 @@
 * [rofi-rbw](https://github.com/fdw/rofi-rbw)
 * [sway-launcher-desktop](https://github.com/Biont/sway-launcher-desktop)
 * [realmenu](https://github.com/nab-os/realmenu)
-* [wezterm](https://github.com/wez/wezterm)
 * [ripgrep](https://github.com/BurntSushi/ripgrep)
 
 # Installing
