@@ -28,6 +28,7 @@ alias dotfiles="git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME"
 git clone --bare https://github.com/nab-os/.dotfiles $HOME/.dotfiles
 dotfiles checkout
 dotfiles config status.showUntrackedFiles no
+git clone https://github.com/sindresorhus/pure.git ~/.config/zsh/pure
 git clone https://github.com/zsh-users/zsh-autosuggestions ~/.config/zsh/zsh-autosuggestions
 git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.config/zsh/zsh-syntax-highlighting
 
