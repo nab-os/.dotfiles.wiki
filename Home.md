@@ -37,6 +37,7 @@
 * [ripgrep](https://github.com/BurntSushi/ripgrep)
 
 # Installing
+Then, for the sway desktop: [[Sway]].
 ```
 mkdir ~/.cache/zsh
 alias dotfiles="git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME"
