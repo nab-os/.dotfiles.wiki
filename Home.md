@@ -2,7 +2,7 @@
 * zsh
 * git
 * [helix](https://github.com/helix-editor/helix)
-* [wezterm](https://github.com/wez/wezterm) (nightly)
+* [alacritty](https://github.com/alacritty/alacritty)
 * [sway](https://github.com/swaywm/sway)
 * [swaysome](https://gitlab.com/hyask/swaysome)
 * [autotiling](https://github.com/nwg-piotr/autotiling)
@@ -50,16 +50,11 @@ git clone https://github.com/sindresorhus/pure.git ~/.config/zsh/pure
 git clone https://github.com/zsh-users/zsh-autosuggestions ~/.config/zsh/zsh-autosuggestions
 git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.config/zsh/zsh-syntax-highlighting
 
-# WezTerm nightly (Ubuntu)
-curl -fsSL https://apt.fury.io/wez/gpg.key | sudo gpg --yes --dearmor -o /usr/share/keyrings/wezterm-fury.gpg
-echo 'deb [signed-by=/usr/share/keyrings/wezterm-fury.gpg] https://apt.fury.io/wez/ * *' | sudo tee /etc/apt/sources.list.d/wezterm.list
-sudo apt update && sudo apt install wezterm-nightly
-
 # Sway desktop (Ubuntu)
 sudo apt install sway swaybg swayidle swaysome autotiling waybar sway-notification-center swayosd \
     rofi wlogout hyprlock grim slurp swappy wl-clipboard cliphist gammastep blueman lxpolkit \
     playerctl wtype gir1.2-gtklayershell-0.1 kdeconnect khal vdirsyncer libsecret-tools gamemode \
-    qt5-style-kvantum qt6-style-kvantum libmpv-dev
+    qt5-style-kvantum qt6-style-kvantum libmpv-dev alacritty
 # Then build mpvpaper and xdg-desktop-portal-luminous, and fetch adw-gtk3 and the Catppuccin themes
 
 #Be carefull when directly executing a script after downloading it !!!
