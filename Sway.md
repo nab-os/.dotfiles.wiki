@@ -26,6 +26,9 @@ meson setup build --prefix ~/.local && ninja -C build install
 git clone https://github.com/waycrate/xdg-desktop-portal-luminous && cd xdg-desktop-portal-luminous
 meson setup build --prefix /usr/local && ninja -C build && sudo ninja -C build install
 sudo cp misc/luminous.portal /usr/share/xdg-desktop-portal/portals/
+
+git clone -b v0.15 https://github.com/jjsullivan5196/wvkbd && cd wvkbd
+git apply ~/.local/share/sway-kit/wvkbd-first-seat.patch && make && install -m 755 wvkbd-mobintl ~/.local/bin/
 ```
 Themes: [adw-gtk3](https://github.com/lassekongo83/adw-gtk3/releases), [Catppuccin cursors](https://github.com/catppuccin/cursors/releases).
 
