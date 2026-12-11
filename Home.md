@@ -2,7 +2,7 @@
 * zsh
 * git
 * [helix](https://github.com/helix-editor/helix)
-* [wezterm](https://github.com/wez/wezterm)
+* [wezterm](https://github.com/wez/wezterm) (nightly)
 * [sway](https://github.com/swaywm/sway)
 * [swaysome](https://gitlab.com/hyask/swaysome)
 * [autotiling](https://github.com/nwg-piotr/autotiling)
@@ -48,6 +48,11 @@ dotfiles config status.showUntrackedFiles no
 git clone https://github.com/sindresorhus/pure.git ~/.config/zsh/pure
 git clone https://github.com/zsh-users/zsh-autosuggestions ~/.config/zsh/zsh-autosuggestions
 git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.config/zsh/zsh-syntax-highlighting
+
+# WezTerm nightly (Ubuntu)
+curl -fsSL https://apt.fury.io/wez/gpg.key | sudo gpg --yes --dearmor -o /usr/share/keyrings/wezterm-fury.gpg
+echo 'deb [signed-by=/usr/share/keyrings/wezterm-fury.gpg] https://apt.fury.io/wez/ * *' | sudo tee /etc/apt/sources.list.d/wezterm.list
+sudo apt update && sudo apt install wezterm-nightly
 
 # Sway desktop (Ubuntu)
 sudo apt install sway swaybg swayidle swaysome autotiling waybar sway-notification-center swayosd \
