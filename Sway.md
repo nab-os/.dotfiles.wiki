@@ -4,6 +4,7 @@ After the [[Home]] steps:
 sudo install -m 755 ~/.local/bin/sway-gnome-session /usr/local/bin/
 sudo install -m 644 ~/.local/share/sway-kit/sway-gnome.desktop /usr/share/wayland-sessions/
 sudo sed -i 's/^#Experimental = false$/Experimental = true/' /etc/bluetooth/main.conf
+sudo locale-gen en_GB.UTF-8
 
 sway-kit-gnome-to-sway
 systemctl --user daemon-reload
