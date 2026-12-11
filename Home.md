@@ -25,6 +25,7 @@
 * [rbw](https://git.tozt.net/rbw)
 * [rofi-rbw](https://github.com/fdw/rofi-rbw)
 * [mpv](https://github.com/mpv-player/mpv)
+* [wvkbd](https://github.com/jjsullivan5196/wvkbd)
 * [mpvpaper](https://github.com/GhostNaN/mpvpaper) (built from source)
 * [KDE Connect](https://invent.kde.org/network/kdeconnect-kde)
 * [xdg-desktop-portal-luminous](https://github.com/waycrate/xdg-desktop-portal-luminous) (built from source)
@@ -58,7 +59,7 @@ sudo apt update && sudo apt install wezterm-nightly
 sudo apt install sway swaybg swayidle swaysome autotiling waybar sway-notification-center swayosd \
     rofi wlogout hyprlock grim slurp swappy wl-clipboard cliphist gammastep blueman lxpolkit \
     playerctl wtype gir1.2-gtklayershell-0.1 kdeconnect khal vdirsyncer libsecret-tools gamemode \
-    qt5-style-kvantum qt6-style-kvantum libmpv-dev
+    qt5-style-kvantum qt6-style-kvantum libmpv-dev wvkbd
 # Then build mpvpaper and xdg-desktop-portal-luminous, and fetch adw-gtk3 and the Catppuccin themes
 
 #Be carefull when directly executing a script after downloading it !!!
