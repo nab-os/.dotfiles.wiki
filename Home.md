@@ -25,6 +25,15 @@
 * [rbw](https://git.tozt.net/rbw)
 * [rofi-rbw](https://github.com/fdw/rofi-rbw)
 * [mpv](https://github.com/mpv-player/mpv)
+* [mpvpaper](https://github.com/GhostNaN/mpvpaper) (built from source)
+* [KDE Connect](https://invent.kde.org/network/kdeconnect-kde)
+* [xdg-desktop-portal-luminous](https://github.com/waycrate/xdg-desktop-portal-luminous) (built from source)
+* [khal](https://github.com/pimutils/khal)
+* [vdirsyncer](https://github.com/pimutils/vdirsyncer)
+* [gamemode](https://github.com/FeralInteractive/gamemode)
+* [adw-gtk3](https://github.com/lassekongo83/adw-gtk3)
+* [Kvantum](https://github.com/tsujan/Kvantum)
+* [Catppuccin](https://github.com/catppuccin) (cursors, kvantum, kde, firefox)
 * [ripgrep](https://github.com/BurntSushi/ripgrep)
 
 # Installing
@@ -42,7 +51,9 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.config/zsh
 # Sway desktop (Ubuntu)
 sudo apt install sway swaybg swayidle swaysome autotiling waybar sway-notification-center swayosd \
     rofi wlogout hyprlock grim slurp swappy wl-clipboard cliphist gammastep blueman lxpolkit \
-    playerctl wtype gir1.2-gtklayershell-0.1
+    playerctl wtype gir1.2-gtklayershell-0.1 kdeconnect khal vdirsyncer libsecret-tools gamemode \
+    qt5-style-kvantum qt6-style-kvantum libmpv-dev
+# Then build mpvpaper and xdg-desktop-portal-luminous, and fetch adw-gtk3 and the Catppuccin themes
 
 #Be carefull when directly executing a script after downloading it !!!
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
